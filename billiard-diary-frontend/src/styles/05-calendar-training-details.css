@@ -1,0 +1,341 @@
+
+.calendar-layout {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.95fr) minmax(320px, 1.05fr);
+  gap: 18px;
+  align-items: start;
+  margin-bottom: 18px;
+}
+
+.day-panel {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+}
+
+.day-training-list {
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.calendar-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.calendar-head h2 {
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.calendar-head small {
+  display: block;
+  margin-top: 3px;
+  color: #6c7f99;
+  text-align: center;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.calendar-weekday {
+  color: #6c7f99;
+  font-size: 13px;
+  font-weight: 900;
+  text-align: center;
+}
+
+.calendar-day {
+  position: relative;
+  aspect-ratio: 1;
+  min-height: 46px;
+  border: 1px solid #dce7f7;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #10233f;
+  font-weight: 900;
+}
+
+.calendar-day.muted {
+  color: #9dafc5;
+  background: #f7faff;
+}
+
+.calendar-day.past {
+  opacity: 0.62;
+}
+
+.calendar-day.selected {
+  border-color: #0f63ce;
+  background: #e9f2ff;
+  color: #0f63ce;
+}
+
+.calendar-day i {
+  position: absolute;
+  left: 50%;
+  bottom: 8px;
+  width: 7px;
+  height: 7px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: #0f63ce;
+}
+
+.calendar-training-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 14px;
+  border: 1px solid #e3ebf7;
+  border-radius: 8px;
+  background: #fbfdff;
+}
+
+.calendar-training-row small {
+  display: block;
+  margin-top: 3px;
+  color: #6c7f99;
+}
+
+.calendar-row-actions {
+  display: grid;
+  gap: 8px;
+  justify-items: end;
+}
+
+.compact-button {
+  min-height: 36px;
+  padding: 8px 12px;
+}
+
+.calendar-action-size {
+  width: max-content;
+  min-width: 138px;
+  min-height: 36px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.create-training-calendar-button {
+  min-width: 180px;
+}
+
+.muted-text {
+  display: block;
+  margin-top: 4px;
+  color: #6c7f99;
+  font-size: 13px;
+}
+
+.training-details-panel {
+  margin-top: 18px;
+}
+
+.details-stack {
+  display: grid;
+  gap: 14px;
+}
+
+.training-details-header,
+.athlete-details-card {
+  padding: 14px;
+  border: 1px solid #e3ebf7;
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+}
+
+.training-details-header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.training-details-header small,
+.athlete-details-card small {
+  display: block;
+  margin-top: 3px;
+  color: #6c7f99;
+}
+
+.status-control {
+  min-width: 210px;
+  gap: 7px;
+  color: #6c7f99;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.status-select-wrap {
+  position: relative;
+}
+
+.status-select-wrap::after {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid #0f63ce;
+  border-bottom: 2px solid #0f63ce;
+  content: "";
+  pointer-events: none;
+  transform: translateY(-65%) rotate(45deg);
+}
+
+.status-control select {
+  min-height: 46px;
+  appearance: none;
+  padding: 11px 42px 11px 14px;
+  border-color: #b8d1f3;
+  background:
+    linear-gradient(180deg, #ffffff 0%, #f4f8ff 100%);
+  color: #10233f;
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: 0 8px 20px rgba(15, 99, 206, 0.08);
+}
+
+.status-control select:disabled {
+  background: #f5f8fd;
+  box-shadow: none;
+}
+
+.modal-backdrop {
+  position: fixed;
+  z-index: 50;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(8, 34, 74, 0.38);
+}
+
+.confirm-modal {
+  width: min(440px, 100%);
+  padding: 22px;
+  border: 1px solid #dce7f7;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 28px 80px rgba(8, 34, 74, 0.24);
+}
+
+.confirm-modal h2 {
+  margin: 0;
+  color: #08224a;
+  font-size: 24px;
+}
+
+.confirm-modal p {
+  margin: 12px 0 0;
+  color: #5f718c;
+  line-height: 1.6;
+}
+
+.modal-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.athlete-details-card h3 {
+  margin: 0 0 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5edf8;
+  color: #08224a;
+}
+
+.details-table {
+  display: grid;
+  gap: 10px;
+}
+
+.details-table-head,
+.details-table-row {
+  display: grid;
+  grid-template-columns: minmax(180px, 1.5fr) minmax(80px, 0.5fr) minmax(80px, 0.5fr) minmax(110px, 0.7fr);
+  gap: 10px;
+  align-items: center;
+}
+
+.details-table-head {
+  padding: 0 12px;
+  color: #6c7f99;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.details-table-row {
+  position: relative;
+  padding: 12px;
+  border: 1px solid #e3ebf7;
+  border-left: 4px solid #0f63ce;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(233, 242, 255, 0.82), transparent 38%),
+    #ffffff;
+  box-shadow: 0 8px 18px rgba(17, 54, 104, 0.05);
+}
+
+.details-table-row > span:first-child {
+  color: #0b3d82;
+  font-weight: 800;
+}
+
+.details-table-row > span:nth-child(2),
+.details-table-row > span:nth-child(3) {
+  width: max-content;
+  max-width: 100%;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #e9f2ff;
+  color: #0f63ce;
+  font-weight: 900;
+}
+
+.item-status-pill {
+  width: max-content;
+  max-width: 100%;
+  display: inline-grid;
+  place-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.item-status-not_started {
+  background: #edf2f8;
+  color: #52657e;
+}
+
+.item-status-in_progress {
+  background: #fff5db;
+  color: #8a5b00;
+}
+
+.item-status-completed {
+  background: #e6f7ef;
+  color: #126339;
+}
+
+.item-status-skipped {
+  background: #fff0df;
+  color: #8a4f00;
+}
+

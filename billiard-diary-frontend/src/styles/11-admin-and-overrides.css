@@ -1,0 +1,72 @@
+/* Admin */
+.admin-page-grid {
+  align-items: start;
+}
+
+.admin-create-form {
+  align-self: start;
+}
+
+.admin-coaches-panel {
+  height: min(650px, calc(100dvh - 220px));
+  min-height: 480px;
+}
+
+.admin-coach-row {
+  align-self: start;
+  width: 100%;
+}
+
+.admin-coach-row strong,
+.admin-coach-row small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@media (max-width: 1100px) {
+  .admin-coaches-panel {
+    height: min(580px, calc(100dvh - 190px));
+    min-height: 380px;
+  }
+}
+
+@media (max-width: 760px) {
+  .admin-coaches-panel {
+    height: min(520px, calc(100dvh - 170px));
+    min-height: 340px;
+  }
+}
+/* Analytics Cyrillic rendering fix */
+.analytics-page,
+.analytics-page h1,
+.analytics-page h2,
+.analytics-page h3,
+.analytics-page th,
+.analytics-page td,
+.analytics-page button,
+.analytics-page span,
+.analytics-page small,
+.analytics-page strong,
+.analytics-page .recharts-text,
+.analytics-page .recharts-legend-item-text {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-synthesis: none;
+  font-variant-ligatures: none;
+  letter-spacing: 0;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+.analytics-chart-card h3,
+.analytics-table-card h3 {
+  font-weight: 800;
+  line-height: 1.28;
+}
+
+.analytics-table th,
+.analytics-kpi-card span,
+.analytics-filter-head small,
+.analytics-table-headline h3 {
+  font-weight: 800;
+}

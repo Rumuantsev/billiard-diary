@@ -1,0 +1,11 @@
+@import './styles/01-base-layout.css';
+@import './styles/02-exercise-editor.css';
+@import './styles/03-library-exercises.css';
+@import './styles/04-athlete-training.css';
+@import './styles/05-calendar-training-details.css';
+@import './styles/06-responsive-core.css';
+@import './styles/07-analytics-legacy.css';
+@import './styles/08-training-comments-attendance.css';
+@import './styles/09-management-responsive.css';
+@import './styles/10-analytics-dashboard.css';
+@import './styles/11-admin-and-overrides.css';

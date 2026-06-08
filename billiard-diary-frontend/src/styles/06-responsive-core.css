@@ -1,0 +1,492 @@
+@media (max-width: 980px) {
+  .calendar-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .panel-head {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .panel-head .exercise-editor-actions {
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+  }
+
+  .athlete-topbar {
+    padding-inline: 16px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .calendar-layout,
+  .library-layout,
+  .exercise-detail-layout,
+  .athlete-workout-layout,
+  .exercise-tools-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .athlete-result-panel {
+    position: static;
+  }
+
+  .day-panel {
+    max-height: none !important;
+  }
+
+  .panel-head .exercise-editor-actions {
+    width: 100%;
+    margin-left: 0;
+    justify-content: flex-start;
+  }
+
+  .exercise-main-fields {
+    grid-row: auto;
+  }
+
+  .exercise-tool-section {
+    height: auto;
+  }
+
+  .billiard-table {
+    min-width: 560px;
+  }
+}
+
+@media (max-width: 680px) {
+  .library-rename-panel,
+  .exercise-detail-grid,
+  .calendar-training-row,
+  .athlete-training-card,
+  .athlete-result-row,
+  .training-details-header,
+  .details-table-head,
+  .details-table-row {
+    grid-template-columns: 1fr;
+  }
+
+  .training-details-header {
+    align-items: stretch;
+  }
+
+  .status-control {
+    min-width: 0;
+  }
+
+  .modal-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .danger-zone {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .calendar-row-actions {
+    justify-items: stretch;
+  }
+
+  .athlete-action-grid,
+  .athlete-attempts {
+    grid-template-columns: 1fr;
+  }
+
+  .calendar-action-size,
+  .create-training-calendar-button {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .calendar-grid {
+    gap: 5px;
+  }
+
+  .calendar-weekday {
+    font-size: 11px;
+  }
+
+  .calendar-day {
+    min-height: 38px;
+    border-radius: 6px;
+    font-size: 13px;
+  }
+
+  .exercise-table-panel {
+    overflow: visible;
+  }
+
+  .table-stage {
+    overflow: visible;
+    padding: 26px 16px 30px;
+    border-radius: 8px;
+  }
+
+  .billiard-table {
+    width: min(100%, 560px);
+    min-width: 0;
+    box-shadow:
+      inset 0 0 18px rgba(9, 84, 103, 0.18),
+      0 10px 22px rgba(8, 34, 74, 0.12);
+  }
+
+  .billiard-table::before {
+    inset: -18px;
+    border-radius: 14px;
+    background:
+      radial-gradient(circle at 0 0, #050914 0 22px, #f3fbff 23px 26px, transparent 27px),
+      radial-gradient(circle at 50% 0, #050914 0 18px, #f3fbff 19px 22px, transparent 23px),
+      radial-gradient(circle at 100% 0, #050914 0 22px, #f3fbff 23px 26px, transparent 27px),
+      radial-gradient(circle at 0 100%, #050914 0 22px, #f3fbff 23px 26px, transparent 27px),
+      radial-gradient(circle at 50% 100%, #050914 0 18px, #f3fbff 19px 22px, transparent 23px),
+      radial-gradient(circle at 100% 100%, #050914 0 22px, #f3fbff 23px 26px, transparent 27px),
+      linear-gradient(145deg, rgba(255, 255, 255, 0.18), transparent 32%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.2), transparent 46%, rgba(3, 37, 67, 0.28)),
+      linear-gradient(90deg, #073d71, #0f78b4 18%, #1684bf 50%, #0f78b4 82%, #073d71);
+    box-shadow:
+      inset 0 0 0 4px #f3fbff,
+      inset 0 0 0 9px rgba(4, 38, 72, 0.64),
+      inset 0 10px 16px rgba(255, 255, 255, 0.15),
+      inset 0 -10px 16px rgba(3, 25, 47, 0.22),
+      0 8px 16px rgba(8, 34, 74, 0.12);
+  }
+
+  .billiard-table::after {
+    background:
+      linear-gradient(#f3fbff, #f3fbff) left 6% top 0 / 40.5% 2px no-repeat,
+      linear-gradient(#f3fbff, #f3fbff) right 6% top 0 / 40.5% 2px no-repeat,
+      linear-gradient(#f3fbff, #f3fbff) left 6% bottom 0 / 40.5% 2px no-repeat,
+      linear-gradient(#f3fbff, #f3fbff) right 6% bottom 0 / 40.5% 2px no-repeat,
+      linear-gradient(#f3fbff, #f3fbff) left center / 2px 82% no-repeat,
+      linear-gradient(#f3fbff, #f3fbff) right center / 2px 82% no-repeat;
+  }
+
+  .ball,
+  .ghost-ball {
+    min-width: 7px;
+  }
+
+  .exercise-preview.full {
+    overflow: visible;
+    padding: 26px 16px 30px;
+  }
+}
+
+@media (max-width: 980px) {
+  .coach-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .app-sidebar {
+    position: fixed;
+    z-index: 20;
+    inset: 58px auto 0 0;
+    width: min(300px, 86vw);
+    transform: translateX(-105%);
+    transition: transform 0.2s ease;
+  }
+
+  .app-sidebar.open {
+    transform: translateX(0);
+  }
+
+  .mobile-header {
+    position: sticky;
+    z-index: 10;
+    top: 0;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    height: 58px;
+    padding: 0 16px;
+    background: #ffffff;
+    border-bottom: 1px solid #dce7f7;
+  }
+
+  .mobile-header .icon-button {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 38px;
+    min-height: 38px;
+    padding: 0;
+  }
+
+  .page {
+    padding: 22px 16px;
+  }
+
+  .content-grid,
+  .editor-grid,
+  .exercise-tools-grid,
+  .training-create-layout,
+  .login-panel {
+    grid-template-columns: 1fr;
+  }
+
+  .exercise-main-fields {
+    grid-row: auto;
+  }
+
+  .athletes-list-panel {
+    max-height: none;
+    min-height: 0;
+  }
+
+  .group-detail-card {
+    height: auto;
+  }
+}
+
+@media (max-width: 680px) {
+  .metric-grid,
+  .form-actions,
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .page-title h1,
+  .login-panel h1 {
+    font-size: 34px;
+  }
+
+  .login-page {
+    padding: 14px;
+  }
+
+  .login-panel,
+  .panel {
+    padding: 16px;
+  }
+
+  .login-panel {
+    gap: 18px;
+  }
+
+  .list-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .group-actions {
+    width: 100%;
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .group-actions button,
+  .group-actions .pill {
+    width: 100%;
+    white-space: normal;
+  }
+
+  .training-form-head {
+    flex-direction: column;
+  }
+
+  .training-item-editor {
+    grid-template-columns: 28px minmax(0, 1fr);
+  }
+
+  .training-item-editor-head {
+    display: none;
+  }
+
+  .training-item-editor input,
+  .training-item-editor .icon-button {
+    grid-column: 2;
+  }
+
+  .billiard-table {
+    min-width: 0;
+  }
+
+  .exercise-editor-actions {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .segmented,
+  .power-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spin-wrap {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .athlete-topbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .athlete-topbar .ghost-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .page {
+    padding: 16px 10px;
+  }
+
+  .mobile-header {
+    padding: 0 10px;
+  }
+
+  .metric-grid,
+  .exercise-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .panel-head,
+  .calendar-head,
+  .training-details-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .form-actions,
+  .modal-actions,
+  .exercise-editor-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .primary-button,
+  .ghost-button,
+  .danger-button,
+  .compact-button,
+  .icon-button,
+  .guide-toggle,
+  .segmented button {
+    width: 100%;
+  }
+
+  .mobile-header .icon-button {
+    width: 38px;
+  }
+
+  .table-stage {
+    padding: 22px 12px 26px;
+  }
+
+  .exercise-preview.full {
+    padding: 22px 12px 26px;
+  }
+
+  .billiard-table {
+    min-width: 0;
+  }
+
+  .details-table {
+    overflow-x: auto;
+  }
+
+  .details-table-head,
+  .details-table-row {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 390px) {
+  body {
+    min-width: 0;
+  }
+
+  .page {
+    padding-inline: 8px;
+  }
+
+  .panel,
+  .login-panel,
+  .confirm-modal {
+    padding: 14px;
+  }
+
+  .calendar-grid {
+    gap: 3px;
+  }
+
+  .calendar-day {
+    min-height: 34px;
+    font-size: 12px;
+  }
+
+  .table-stage {
+    padding: 20px 10px 24px;
+  }
+
+  .exercise-preview.full {
+    padding: 20px 10px 24px;
+  }
+
+  .billiard-table {
+    min-width: 0;
+  }
+}
+
+.athlete-details-head {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5edf8;
+}
+
+.athlete-details-head h3 {
+  margin: 0 0 8px;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.attendance-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.attendance-pill {
+  width: max-content;
+  display: inline-grid;
+  place-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.attendance-unknown {
+  background: #edf2f8;
+  color: #52657e;
+}
+
+.attendance-present {
+  border-color: #bce8cf;
+  background: #e6f7ef;
+  color: #126339;
+}
+
+.attendance-absent {
+  border-color: #ffd0d6;
+  background: #ffe9eb;
+  color: #9e1d2c;
+}
+
+.attendance-card.attendance-present {
+  border-left: 4px solid #1f9d55;
+}
+
+.attendance-card.attendance-absent {
+  border-left: 4px solid #d43d4f;
+}
+

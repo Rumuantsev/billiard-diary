@@ -1,0 +1,183 @@
+/* Responsive sidebar and management panels */
+@media (max-width: 1100px) {
+  .app-sidebar {
+    height: calc(100dvh - 58px);
+    max-height: calc(100dvh - 58px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-bottom: max(18px, env(safe-area-inset-bottom));
+  }
+
+  .app-sidebar .side-nav {
+    flex: 0 0 auto;
+  }
+
+  .app-sidebar .sidebar-footer {
+    margin-top: 18px;
+  }
+}
+
+.athletes-page-grid,
+.groups-page-grid {
+  align-items: stretch;
+}
+
+.athletes-page-grid > .panel,
+.groups-page-grid > .panel {
+  height: min(680px, calc(100dvh - 210px));
+  min-height: 560px;
+}
+
+.athletes-page-grid .training-form,
+.groups-page-grid .training-form,
+.athletes-list-panel {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+}
+
+.athletes-scroll-list,
+.group-athletes-scroll {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.athletes-list-panel .athletes-scroll-list {
+  flex: 1 1 auto;
+}
+
+.groups-page-grid .group-athletes-scroll {
+  flex: 1 1 auto;
+  max-height: none;
+}
+
+.groups-page-grid .tool-section {
+  display: flex;
+  min-height: 0;
+  flex: 1 1 auto;
+  flex-direction: column;
+}
+
+.groups-page-grid .training-form > button,
+.athletes-page-grid .training-form > button {
+  margin-top: auto;
+}
+
+@media (max-width: 1100px) {
+  .athletes-page-grid > .panel,
+  .groups-page-grid > .panel {
+    height: auto;
+    min-height: 0;
+  }
+
+  .athletes-list-panel,
+  .groups-page-grid .athletes-list-panel {
+    height: min(620px, calc(100dvh - 190px));
+    min-height: 420px;
+  }
+
+  .groups-page-grid .training-form {
+    min-height: 520px;
+  }
+
+  .groups-page-grid .group-athletes-scroll {
+    max-height: 260px;
+  }
+}
+
+@media (max-width: 680px) {
+  .athletes-list-panel,
+  .groups-page-grid .athletes-list-panel {
+    height: min(560px, calc(100dvh - 170px));
+    min-height: 360px;
+  }
+
+  .groups-page-grid .training-form {
+    min-height: 500px;
+  }
+}
+
+.athletes-page-grid > .training-form {
+  height: auto;
+  min-height: 0;
+  align-self: start;
+}
+
+.athletes-page-grid .training-form > button {
+  margin-top: 0;
+}
+
+@media (max-width: 1100px) {
+  .app-sidebar {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .app-sidebar .sidebar-footer {
+    margin-top: auto;
+    flex: 0 0 auto;
+  }
+}
+
+.athletes-list-panel .athletes-scroll-list {
+  align-content: start;
+  align-items: start;
+}
+
+.athletes-list-panel .athletes-scroll-list > .list-row,
+.athletes-list-panel .athletes-scroll-list > .group-row,
+.athletes-list-panel .athletes-scroll-list > .athlete-list-row {
+  align-self: start;
+  width: 100%;
+}
+
+.groups-page-grid .group-athletes-scroll {
+  align-content: start;
+  align-items: start;
+}
+
+.groups-page-grid .group-athletes-scroll > .checkbox-row {
+  align-self: start;
+  width: 100%;
+}
+
+.groups-page-grid .athletes-list-panel {
+  height: min(610px, calc(100dvh - 240px));
+  min-height: 500px;
+}
+
+@media (max-width: 1100px) {
+  .groups-page-grid .athletes-list-panel {
+    height: min(560px, calc(100dvh - 210px));
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 680px) {
+  .groups-page-grid .athletes-list-panel {
+    height: min(520px, calc(100dvh - 180px));
+    min-height: 340px;
+  }
+}
+
+.groups-page-grid .athletes-list-panel {
+  height: min(560px, calc(100dvh - 280px));
+  min-height: 440px;
+}
+
+@media (max-width: 1100px) {
+  .groups-page-grid .athletes-list-panel {
+    height: min(520px, calc(100dvh - 240px));
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 680px) {
+  .groups-page-grid .athletes-list-panel {
+    height: min(480px, calc(100dvh - 210px));
+    min-height: 320px;
+  }
+}
+
+

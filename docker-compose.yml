@@ -1,0 +1,52 @@
+services:
+  db:
+    image: postgres:16
+    container_name: billiard_diary_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: billiard_diary
+    ports:
+      - "5433:5432"
+    volumes:
+      - billiard_diary_pgdata:/var/lib/postgresql/data
+      - ./billiard-diary-backend/src/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d billiard_diary"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  backend:
+    build:
+      context: ./billiard-diary-backend
+    container_name: billiard_diary_backend
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PORT: 3000
+      DB_HOST: db
+      DB_PORT: 5432
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      DB_NAME: billiard_diary
+      JWT_SECRET: local-development-secret-change-me
+      JWT_EXPIRES_IN: 1h
+      CORS_ORIGIN: http://localhost:3106,http://localhost:5173,http://127.0.0.1:3106,http://127.0.0.1:5173
+    ports:
+      - "3000:3000"
+
+  frontend:
+    build:
+      context: ./billiard-diary-frontend
+      args:
+        VITE_API_URL: http://localhost:3000
+    container_name: billiard_diary_frontend
+    depends_on:
+      - backend
+    ports:
+      - "3106:80"
+
+volumes:
+  billiard_diary_pgdata:

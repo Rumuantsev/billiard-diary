@@ -1,0 +1,323 @@
+.athlete-shell {
+  min-height: 100vh;
+  background: #f5f8fd;
+}
+
+.athlete-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 28px;
+  background: #ffffff;
+  border-bottom: 1px solid #dce7f7;
+}
+
+.athlete-topbar small {
+  display: block;
+  margin-top: 3px;
+  color: #6c7f99;
+}
+
+.athlete-topbar .ghost-button {
+  border-color: #0f63ce;
+  background: #0f63ce;
+  color: #ffffff;
+  transition:
+    background 0.18s ease,
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    transform 0.18s ease;
+}
+
+.athlete-topbar .ghost-button:hover {
+  border-color: #0a55b5;
+  background: #0a55b5;
+  box-shadow: 0 12px 24px rgba(15, 99, 206, 0.24);
+  transform: translateY(-1px);
+}
+
+.athlete-training-panel,
+.athlete-result-panel {
+  display: grid;
+  gap: 16px;
+}
+
+.athlete-training-panel .panel-head small,
+.athlete-exercise-row small,
+.athlete-training-card small,
+.athlete-result-row small {
+  display: block;
+  margin-top: 3px;
+  color: #6c7f99;
+}
+
+.athlete-training-list,
+.athlete-exercise-list,
+.athlete-results-list {
+  display: grid;
+  gap: 12px;
+}
+
+.athlete-training-card,
+.athlete-exercise-row,
+.athlete-result-row {
+  display: grid;
+  gap: 14px;
+  align-items: center;
+  padding: 14px;
+  border: 1px solid #cfe3fb;
+  border-left: 4px solid #0f63ce;
+  border-radius: 8px;
+  background:
+    linear-gradient(90deg, rgba(233, 242, 255, 0.9), transparent 42%),
+    #ffffff;
+  box-shadow: 0 10px 24px rgba(17, 54, 104, 0.07);
+}
+
+.athlete-training-card {
+  grid-template-columns: minmax(0, 1fr) auto auto;
+}
+
+.athlete-exercise-row {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.athlete-workout-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.athlete-result-panel {
+  position: static;
+}
+
+.athlete-attempts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.athlete-attempts div,
+.athlete-result-row > div:not(:first-child) {
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  border: 1px solid #d7e8fb;
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, #ffffff 0%, #eef6ff 100%);
+}
+
+.athlete-result-row > div:first-child strong {
+  color: #0b3d82;
+  font-size: 17px;
+}
+
+.athlete-attempts span,
+.athlete-result-row span {
+  color: #6c7f99;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.athlete-attempts strong {
+  color: #0f63ce;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.athlete-action-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.athlete-action-grid:last-child {
+  grid-template-columns: 1fr;
+}
+
+.athlete-result-row {
+  width: 100%;
+  font: inherit;
+  text-align: left;
+  grid-template-columns: minmax(180px, 1.4fr) repeat(2, minmax(100px, 0.6fr));
+}
+
+.athlete-result-row:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 30px rgba(17, 54, 104, 0.11);
+}
+
+.athlete-result-row:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.athlete-result-row.result-tone-good {
+  border-color: #bce8cf;
+  border-left-color: #1f9d55;
+  background:
+    linear-gradient(90deg, rgba(230, 247, 239, 0.95), transparent 42%),
+    #ffffff;
+}
+
+.athlete-result-row.result-tone-good > div:first-child strong,
+.athlete-result-row.result-tone-good > div:not(:first-child) strong {
+  color: #126339;
+}
+
+.athlete-result-row.result-tone-good > div:not(:first-child) {
+  border-color: #ccefdc;
+  background:
+    linear-gradient(180deg, #ffffff 0%, #effaf4 100%);
+}
+
+.athlete-result-row.result-tone-middle {
+  border-color: #ffe0b3;
+  border-left-color: #e08a16;
+  background:
+    linear-gradient(90deg, rgba(255, 245, 219, 0.98), transparent 42%),
+    #ffffff;
+}
+
+.athlete-result-row.result-tone-middle > div:first-child strong,
+.athlete-result-row.result-tone-middle > div:not(:first-child) strong {
+  color: #8a5b00;
+}
+
+.athlete-result-row.result-tone-middle > div:not(:first-child) {
+  border-color: #ffe5bd;
+  background:
+    linear-gradient(180deg, #ffffff 0%, #fff8e8 100%);
+}
+
+.athlete-result-row.result-tone-low {
+  border-color: #ffd0d6;
+  border-left-color: #d43d4f;
+  background:
+    linear-gradient(90deg, rgba(255, 233, 235, 0.98), transparent 42%),
+    #ffffff;
+}
+
+.athlete-result-row.result-tone-low > div:first-child strong,
+.athlete-result-row.result-tone-low > div:not(:first-child) strong {
+  color: #9e1d2c;
+}
+
+.athlete-result-row.result-tone-low > div:not(:first-child) {
+  border-color: #ffd7dc;
+  background:
+    linear-gradient(180deg, #ffffff 0%, #fff1f3 100%);
+}
+
+.athlete-result-row > div:not(:first-child) strong {
+  color: #0f63ce;
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.status-not_started {
+  background: #edf2f8;
+  color: #52657e;
+}
+
+.status-skipped {
+  background: #fff0df;
+  color: #8a4f00;
+}
+
+.checkbox-list {
+  display: grid;
+  gap: 8px;
+}
+
+.group-athletes-scroll {
+  max-height: 270px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.checkbox-row {
+  display: flex;
+  grid-template-columns: none;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid #e3ebf7;
+  border-radius: 8px;
+  background: #fbfdff;
+  font-weight: 400;
+}
+
+.checkbox-row input {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+}
+
+.checkbox-row small {
+  display: block;
+  margin-top: 2px;
+  color: #6c7f99;
+}
+
+.group-row {
+  align-items: flex-start;
+}
+
+.group-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 8px;
+  align-items: center;
+}
+
+.group-actions button,
+.group-actions .pill {
+  white-space: nowrap;
+}
+
+.group-assignments {
+  display: grid;
+  gap: 12px;
+}
+
+.athlete-assignment-card {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #e3ebf7;
+  border-radius: 8px;
+  background: #fbfdff;
+}
+
+.athlete-assignment-card .panel-head {
+  margin-bottom: 0;
+}
+
+.athlete-assignment-card small {
+  display: block;
+  margin-top: 3px;
+  color: #6c7f99;
+}
+
+.training-form-head {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 2px;
+}
+
+.training-form-head small {
+  display: block;
+  margin-top: 5px;
+  color: #6c7f99;
+}
